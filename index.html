@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична №4</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Визначення геолокації</h1>
+        <div class="controls">
+            <button id="watch" class="btn start">Почати стеження (Watch)</button>
+            <button id="clearWatch" class="btn stop">Зупинити (Clear)</button>
+        </div>
+        <div class="info-panel">
+            <div id="location">Тут будуть ваші координати...</div>
+            <div id="distance">Відстань до коледжу...</div>
+        </div>
+        <div class="destination-controls">
+            <h3>Пошук на карті (Інд. завдання)</h3>
+            <input type="number" id="destLat" placeholder="Широта (Lat)" step="any">
+            <input type="number" id="destLng" placeholder="Довгота (Lng)" step="any">
+            <button id="goToDest" class="btn action">Перейти до точки</button>
+        </div>
+        <div id="map"></div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
